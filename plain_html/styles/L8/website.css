@@ -9,7 +9,7 @@ body, p, a{
 
 #nike-price{
     font-size: 20px;
-    color: rgb(228, 228, 23);
+    color: rgb(255, 223, 154);
     font-weight: bolder;
 }
 
@@ -19,6 +19,9 @@ body, p, a{
 }
 
 button{
-    border: none;
-    
+    border: solid rgb(153, 105, 0) 1px;
+    background-color: rgb(255, 223, 154);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor:pointer;
 }
