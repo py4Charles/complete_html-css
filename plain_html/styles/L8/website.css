@@ -1,3 +1,15 @@
-.nike-header{
+body, p{
+    margin: 0
+}
+
+#nike-header{
     font-size: 50px;
+    font-weight: bold;
+    margin: 0 10px
+}
+
+#nike-price{
+    font-size: 20px;
+    color: rgb(228, 228, 23);
+    font-weight: bolder;
 }
